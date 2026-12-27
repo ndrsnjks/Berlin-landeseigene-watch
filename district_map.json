@@ -1,0 +1,290 @@
+[
+ {
+  "id": 106,
+  "name": "Gesundbrunnen",
+  "bezirk_id": 1,
+  "bezirk": "Mitte"
+ },
+ {
+  "id": 101,
+  "name": "Mitte",
+  "bezirk_id": 1,
+  "bezirk": "Mitte"
+ },
+ {
+  "id": 102,
+  "name": "Moabit",
+  "bezirk_id": 1,
+  "bezirk": "Mitte"
+ },
+ {
+  "id": 105,
+  "name": "Wedding",
+  "bezirk_id": 1,
+  "bezirk": "Mitte"
+ },
+ {
+  "id": 201,
+  "name": "Friedrichshain",
+  "bezirk_id": 2,
+  "bezirk": "Friedrichshain-Kreuzberg"
+ },
+ {
+  "id": 309,
+  "name": "Buch",
+  "bezirk_id": 3,
+  "bezirk": "Pankow"
+ },
+ {
+  "id": 301,
+  "name": "Prenzlauer Berg",
+  "bezirk_id": 3,
+  "bezirk": "Pankow"
+ },
+ {
+  "id": 407,
+  "name": "Halensee",
+  "bezirk_id": 4,
+  "bezirk": "Charlottenburg-Wilmersdorf"
+ },
+ {
+  "id": 403,
+  "name": "Schmargendorf",
+  "bezirk_id": 4,
+  "bezirk": "Charlottenburg-Wilmersdorf"
+ },
+ {
+  "id": 508,
+  "name": "Falkenhagener Feld",
+  "bezirk_id": 5,
+  "bezirk": "Spandau"
+ },
+ {
+  "id": 507,
+  "name": "Hakenfelde",
+  "bezirk_id": 5,
+  "bezirk": "Spandau"
+ },
+ {
+  "id": 502,
+  "name": "Haselhorst",
+  "bezirk_id": 5,
+  "bezirk": "Spandau"
+ },
+ {
+  "id": 506,
+  "name": "Kladow",
+  "bezirk_id": 5,
+  "bezirk": "Spandau"
+ },
+ {
+  "id": 504,
+  "name": "Staaken",
+  "bezirk_id": 5,
+  "bezirk": "Spandau"
+ },
+ {
+  "id": 509,
+  "name": "Wilhelmstadt",
+  "bezirk_id": 5,
+  "bezirk": "Spandau"
+ },
+ {
+  "id": 603,
+  "name": "Lankwitz",
+  "bezirk_id": 6,
+  "bezirk": "Steglitz-Zehlendorf"
+ },
+ {
+  "id": 602,
+  "name": "Lichterfelde",
+  "bezirk_id": 6,
+  "bezirk": "Steglitz-Zehlendorf"
+ },
+ {
+  "id": 601,
+  "name": "Steglitz",
+  "bezirk_id": 6,
+  "bezirk": "Steglitz-Zehlendorf"
+ },
+ {
+  "id": 704,
+  "name": "Mariendorf",
+  "bezirk_id": 7,
+  "bezirk": "Tempelhof-Schöneberg"
+ },
+ {
+  "id": 705,
+  "name": "Marienfelde",
+  "bezirk_id": 7,
+  "bezirk": "Tempelhof-Schöneberg"
+ },
+ {
+  "id": 703,
+  "name": "Tempelhof",
+  "bezirk_id": 7,
+  "bezirk": "Tempelhof-Schöneberg"
+ },
+ {
+  "id": 803,
+  "name": "Buckow",
+  "bezirk_id": 8,
+  "bezirk": "Neukölln"
+ },
+ {
+  "id": 805,
+  "name": "Gropiusstadt",
+  "bezirk_id": 8,
+  "bezirk": "Neukölln"
+ },
+ {
+  "id": 907,
+  "name": "Adlershof",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 901,
+  "name": "Alt-Treptow",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 906,
+  "name": "Altglienicke",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 908,
+  "name": "Bohnsdorf",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 911,
+  "name": "Friedrichshagen",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 913,
+  "name": "Grünau",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 904,
+  "name": "Johannisthal",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 910,
+  "name": "Köpenick",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 905,
+  "name": "Niederschöneweide",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 909,
+  "name": "Oberschöneweide",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 902,
+  "name": "Plänterwald",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 912,
+  "name": "Rahnsdorf",
+  "bezirk_id": 9,
+  "bezirk": "Treptow-Köpenick"
+ },
+ {
+  "id": 1002,
+  "name": "Biesdorf",
+  "bezirk_id": 10,
+  "bezirk": "Marzahn-Hellersdorf"
+ },
+ {
+  "id": 1005,
+  "name": "Hellersdorf",
+  "bezirk_id": 10,
+  "bezirk": "Marzahn-Hellersdorf"
+ },
+ {
+  "id": 1004,
+  "name": "Mahlsdorf",
+  "bezirk_id": 10,
+  "bezirk": "Marzahn-Hellersdorf"
+ },
+ {
+  "id": 1001,
+  "name": "Marzahn",
+  "bezirk_id": 10,
+  "bezirk": "Marzahn-Hellersdorf"
+ },
+ {
+  "id": 1110,
+  "name": "Alt-Hohenschönhausen",
+  "bezirk_id": 11,
+  "bezirk": "Lichtenberg"
+ },
+ {
+  "id": 1111,
+  "name": "Fennpfuhl",
+  "bezirk_id": 11,
+  "bezirk": "Lichtenberg"
+ },
+ {
+  "id": 1101,
+  "name": "Friedrichsfelde",
+  "bezirk_id": 11,
+  "bezirk": "Lichtenberg"
+ },
+ {
+  "id": 1102,
+  "name": "Karlshorst",
+  "bezirk_id": 11,
+  "bezirk": "Lichtenberg"
+ },
+ {
+  "id": 1103,
+  "name": "Lichtenberg",
+  "bezirk_id": 11,
+  "bezirk": "Lichtenberg"
+ },
+ {
+  "id": 1109,
+  "name": "Neu-Hohenschönhausen",
+  "bezirk_id": 11,
+  "bezirk": "Lichtenberg"
+ },
+ {
+  "id": 1210,
+  "name": "Märkisches Viertel",
+  "bezirk_id": 12,
+  "bezirk": "Reinickendorf"
+ },
+ {
+  "id": 1201,
+  "name": "Reinickendorf",
+  "bezirk_id": 12,
+  "bezirk": "Reinickendorf"
+ },
+ {
+  "id": 1209,
+  "name": "Wittenau",
+  "bezirk_id": 12,
+  "bezirk": "Reinickendorf"
+ }
+]

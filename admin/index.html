@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wohnungs-Watch · filtres de recherche</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gate">
+    <div class="gate-inner">
+      <h1 class="hero-title">Wohnungs-<br>Watch</h1>
+      <input id="gate-pass" type="password" placeholder="Mot de passe" autocomplete="off">
+      <button id="gate-btn" class="btn primary">Ouvrir</button>
+      <p id="gate-status" class="muted"></p>
+    </div>
+  </div>
+
+  <main id="app" hidden>
+    <div class="wrap">
+      <header class="hero">
+        <div class="hero-text">
+          <h1 class="hero-title">Wohnungs-<br>Watch</h1>
+          <p class="hero-sub">Définis ce que le bot recherche sur inberlinwohnen.de. Chaque nouveau résultat arrive directement dans le canal Telegram.</p>
+        </div>
+        <figure class="hero-figure"><img src="header.jpg" alt="Historic building"></figure>
+      </header>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">01</span><h2>Pièces</h2><p>Nombre, demi-pièces comprises.</p></div>
+        <div class="rowbody"><div class="ranges">
+          <label>de<input class="num" id="f-rooms_min" type="number" step="0.5" inputmode="numeric" placeholder="–"></label>
+          <label>à<input class="num" id="f-rooms_max" type="number" step="0.5" inputmode="numeric" placeholder="–"></label>
+        </div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">02</span><h2>Surface</h2><p>En m².</p></div>
+        <div class="rowbody"><div class="ranges">
+          <label>de<input class="num" id="f-area_min" type="number" step="0.1" inputmode="numeric" placeholder="–"></label>
+          <label>à<input class="num" id="f-area_max" type="number" step="0.1" inputmode="numeric" placeholder="–"></label>
+        </div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">03</span><h2>Loyer hors charges</h2><p>En € par mois.</p></div>
+        <div class="rowbody"><div class="ranges">
+          <label>de<input class="num" id="f-rent_net_min" type="number" step="0.01" inputmode="numeric" placeholder="–"></label>
+          <label>à<input class="num" id="f-rent_net_max" type="number" step="0.01" inputmode="numeric" placeholder="–"></label>
+        </div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">04</span><h2>Loyer total</h2><p>Loyer + charges, en €.</p></div>
+        <div class="rowbody"><div class="ranges">
+          <label>de<input class="num" id="f-rent_total_min" type="number" step="0.01" inputmode="numeric" placeholder="–"></label>
+          <label>à<input class="num" id="f-rent_total_max" type="number" step="0.01" inputmode="numeric" placeholder="–"></label>
+        </div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">05</span><h2>Étage</h2><p>Niveau.</p></div>
+        <div class="rowbody"><div class="ranges">
+          <label>de<input class="num" id="f-level_min" type="number" inputmode="numeric" placeholder="–"></label>
+          <label>à<input class="num" id="f-level_max" type="number" inputmode="numeric" placeholder="–"></label>
+        </div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">06</span><h2>WBS</h2><p>Attestation d'éligibilité au logement.</p></div>
+        <div class="rowbody"><div class="chips" id="chips-wbs"></div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">07</span><h2>Quartiers</h2><p>Choix multiple — filtre les quartiers détaillés ci-dessous.</p></div>
+        <div class="rowbody"><div class="chips" id="chips-districts"></div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">08</span><h2>Quartiers détaillés</h2><p>Ortsteile — affichés selon les quartiers choisis.</p></div>
+        <div class="rowbody"><div class="chips" id="chips-ortsteile"></div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">09</span><h2>Sociétés</h2><p>Les sept sociétés publiques de Berlin.</p></div>
+        <div class="rowbody"><div class="chips" id="chips-companies"></div></div>
+      </section>
+
+      <section class="row">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">10</span><h2>Enregistrer</h2><p>Enregistre ta recherche — elle est appliquée à chaque exécution, toutes les 5 minutes.</p></div>
+        <div class="rowbody">
+          <div class="actions">
+            <button id="btn-save" class="btn primary">Enregistrer</button>
+          </div>
+          <p id="filter-status" class="muted"></p>
+        </div>
+      </section>
+
+      <footer class="row" id="footer-status">
+        <div class="rowhead"><span class="idx" style="color:#4F5B3A">●</span><h2>Statut</h2><p>Dernière exécution &amp; canal.</p></div>
+        <div class="rowbody">
+          <p id="boot-status" class="muted">chargement…</p>
+          <div id="status-body" hidden>
+            <p id="run-status" class="muted"></p>
+            <p id="tg-status" class="muted"></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+  <script src="ortsteile.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

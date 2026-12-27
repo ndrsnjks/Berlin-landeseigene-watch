@@ -1,0 +1,10 @@
+[build]
+  command = ""
+  publish = "admin"
+  functions = "netlify/functions"
+
+# single-page admin app
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

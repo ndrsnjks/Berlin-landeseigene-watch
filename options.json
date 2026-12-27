@@ -1,0 +1,140 @@
+{
+  "companies": [
+    {
+      "id": "0",
+      "name": "... zeige alle Gesellschaften"
+    },
+    {
+      "id": "7",
+      "name": "Wohnungen der berlinovo"
+    },
+    {
+      "id": "1",
+      "name": "Wohnungen der degewo"
+    },
+    {
+      "id": "2",
+      "name": "Wohnungen der GESOBAU"
+    },
+    {
+      "id": "3",
+      "name": "Wohnungen der Gewobag"
+    },
+    {
+      "id": "4",
+      "name": "Wohnungen der HOWOGE"
+    },
+    {
+      "id": "5",
+      "name": "Wohnungen der STADT UND LAND"
+    },
+    {
+      "id": "6",
+      "name": "Wohnungen der WBM"
+    }
+  ],
+  "districts": [
+    {
+      "id": "1",
+      "name": "Mitte"
+    },
+    {
+      "id": "2",
+      "name": "Friedrichshain-Kreuzberg"
+    },
+    {
+      "id": "3",
+      "name": "Pankow"
+    },
+    {
+      "id": "4",
+      "name": "Charlottenburg-Wilmersdorf"
+    },
+    {
+      "id": "5",
+      "name": "Spandau"
+    },
+    {
+      "id": "6",
+      "name": "Steglitz-Zehlendorf"
+    },
+    {
+      "id": "7",
+      "name": "Tempelhof-Schöneberg"
+    },
+    {
+      "id": "8",
+      "name": "Neukölln"
+    },
+    {
+      "id": "9",
+      "name": "Treptow-Köpenick"
+    },
+    {
+      "id": "10",
+      "name": "Marzahn-Hellersdorf"
+    },
+    {
+      "id": "11",
+      "name": "Lichtenberg"
+    },
+    {
+      "id": "12",
+      "name": "Reinickendorf"
+    }
+  ],
+  "flatAttributes": [
+    {
+      "id": "3",
+      "name": "Seniorenwohnung"
+    },
+    {
+      "id": "4",
+      "name": "Dachgeschosswohnung"
+    },
+    {
+      "id": "5",
+      "name": "Maisonette Wohnung"
+    },
+    {
+      "id": "6",
+      "name": "Barrierefrei"
+    },
+    {
+      "id": "9",
+      "name": "Aufzug"
+    },
+    {
+      "id": "10",
+      "name": "Auto-Stellplatz"
+    },
+    {
+      "id": "12",
+      "name": "Balkon / Loggia / Terrasse"
+    },
+    {
+      "id": "13",
+      "name": "Dusche"
+    },
+    {
+      "id": "14",
+      "name": "Badewanne"
+    },
+    {
+      "id": "15",
+      "name": "Gäste WC"
+    },
+    {
+      "id": "17",
+      "name": "Keller"
+    },
+    {
+      "id": "18",
+      "name": "Garten"
+    },
+    {
+      "id": "19",
+      "name": "Weitgehend rollstuhlgerechte Wohnung"
+    }
+  ]
+}

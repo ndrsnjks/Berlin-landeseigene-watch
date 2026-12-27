@@ -1,0 +1,25 @@
+{
+  "base_url": "https://www.inberlinwohnen.de/wohnungsfinder",
+  "max_pages": 3,
+  "page_delay_seconds": 1.0,
+  "notify_on_first_run": false,
+  "seen_ttl_days": 30,
+  "filters": {
+    "rooms_min": null,
+    "rooms_max": null,
+    "area_min": null,
+    "area_max": null,
+    "rent_net_min": null,
+    "rent_net_max": null,
+    "rent_total_min": null,
+    "rent_total_max": null,
+    "level_min": null,
+    "level_max": null,
+    "wbs": "",
+    "districts": [],
+    "companies": [],
+    "ortsteile": [],
+    "sort": "created_at.desc"
+  },
+  "query": {}
+}

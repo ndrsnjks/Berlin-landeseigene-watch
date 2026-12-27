@@ -1,0 +1,54 @@
+name: Wohnungs-Watch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# serialize runs: overlapping runs would race on the state commit (push rejected)
+concurrency:
+  group: wohnungs-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run scraper
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MAX_PAGES: "3"      # newest-first sort: page 1-3 is enough to catch new listings
+          PAGE_DELAY: "0.4"
+        run: python3 scraper.py
+
+      - name: Commit updated state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add seen.json telegram.json options.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update watcher state [skip ci]"
+            if ! git push; then
+              # another run pushed state in the meantime: rebase and retry once
+              git pull --rebase origin main || { git rebase --abort; }
+              git push
+            fi
+          else
+            echo "state unchanged"
+          fi
